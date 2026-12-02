@@ -10,5 +10,6 @@ project:
   toc:
     - file: index.md
     - file: m1_crawling.ipynb
+    - file: m2_parsing.ipynb
 site:
   template: book-theme

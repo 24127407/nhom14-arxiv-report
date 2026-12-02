@@ -1,0 +1,44 @@
+{
+  "milestone": "m2",
+  "n_segments_measured": 6,
+  "includes_estimated_segment_1": true,
+  "n_papers": 20000,
+  "n_papers_timed": 20000,
+  "total_wall_s": 44731.7,
+  "total_wall_h": 12.43,
+  "stages_s": {
+    "bib": 52130.9,
+    "tree": 2304.8,
+    "content": 5433.6,
+    "export": 499.4
+  },
+  "avg_paper_s": 2.993,
+  "max_paper_s": 2406.65,
+  "peak_ram_mb": 2206.9,
+  "avg_ram_mb": 674.5,
+  "export_wall_s": 499.4,
+  "export_peak_ram_mb": 1671.9,
+  "n_failed": 0,
+  "success_rate": 1.0,
+  "parse_success_rate": 0.9999,
+  "dedup": {
+    "bibtex": {
+      "before": 5222090,
+      "after": 3569662,
+      "reduction_pct": 31.64
+    },
+    "elements": {
+      "before": 13077511,
+      "after": 9757558,
+      "reduction_pct": 25.39
+    }
+  },
+  "output_json_bytes": 28249518428,
+  "output_parquet_bytes": 858145788,
+  "final_output_mb": 27759.2,
+  "peak_disk_note": "monitor đĩa của run_m2 thường ở chế độ ước tính; dùng final_output_mb + dung lượng corpus M1 làm đỉnh đĩa.",
+  "notes": [
+    "Lượt 1 (1 worker) bị ngắt: thời gian lấy từ log (ước tính), không có RAM/disk/stage đo trực tiếp.",
+    "stages_s_total = đo được + ước tính lượt 1 theo tỉ lệ stage của các đợt sau."
+  ]
+}

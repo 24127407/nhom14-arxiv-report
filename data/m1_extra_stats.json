@@ -1,0 +1,44 @@
+{
+  "version_status_counts": {
+    "ok": 27973,
+    "empty": 1557
+  },
+  "empty_reason_counts": {
+    "pdf_only": 1553,
+    "single_file_not_tex": 3,
+    "no_tex_in_archive": 1
+  },
+  "version_files_stats_tex": {
+    "count": 27973,
+    "mean": 4.68,
+    "median": 2.0,
+    "p90": 12.0,
+    "p99": 32.0,
+    "max": 134
+  },
+  "version_files_stats_all": {
+    "count": 29530,
+    "mean": 4.44,
+    "median": 2.0,
+    "max": 134
+  },
+  "refs_failures": {
+    "total_events": 1599,
+    "unique_papers": 1353,
+    "categories": {
+      "request_failure": 1561,
+      "invalid_response": 38
+    },
+    "errors": {
+      "HTTP 429": 1561,
+      "paper not found or no references in Semantic Scholar response": 38
+    }
+  },
+  "references_stats": {
+    "total_local_references": 765479,
+    "references_with_arxiv_id": 375096,
+    "references_without_arxiv_id": 390383,
+    "published_rows": 375096,
+    "duplicate_rows": 1
+  }
+}

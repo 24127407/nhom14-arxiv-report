@@ -13,3 +13,5 @@ project:
     - file: m2_parsing.ipynb
 site:
   template: book-theme
+  options:
+    logo_text: Nhóm 14 — Đồ án arXiv
